@@ -1,20 +1,48 @@
-<ion-header [translucent]="true">
+<ion-header>
   <ion-toolbar>
     <ion-title>
-      Blank
+      Avatar y Button
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding">
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <!-- ion-avatar -->
+  <ion-item lines="none">
+    <ion-avatar slot="start">
+      <img src="assets/img/avatar.jpg" alt="Avatar">
+    </ion-avatar>
+
+    <ion-label>
+      <h2>Lyrken</h2>
+      <p>Calle</p>
+    </ion-label>
+  </ion-item>
+
+  <br>
+
+  <!-- ion-button -->
+ <ion-button
+  expand="block"
+  color="primary"
+  href="https://www.linkedin.com/in/lyrken/"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  LinkedIn
+</ion-button>
+
+
+<ion-button
+  expand="block"
+  fill="outline"
+  color="dark"
+  href="https://github.com/lyrken"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  GitHub
+</ion-button>
+
 </ion-content>
